@@ -1,0 +1,206 @@
+$date
+	Fri Nov 20 00:49:16 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module digital_clock02_tb $end
+$var wire 32 ! seconds [31:0] $end
+$var wire 32 " minutes [31:0] $end
+$var wire 32 # hours [31:0] $end
+$var reg 1 $ clk $end
+$var reg 1 % rst $end
+$var reg 1 & set_hours $end
+$var reg 1 ' set_minutes $end
+$var reg 1 ( set_mode $end
+$scope module uut $end
+$var wire 1 $ clk $end
+$var wire 1 % rst $end
+$var wire 1 & set_hours $end
+$var wire 1 ' set_minutes $end
+$var wire 1 ( set_mode $end
+$var parameter 32 ) divideBy $end
+$var reg 27 * count [26:0] $end
+$var integer 32 + hours [31:0] $end
+$var integer 32 , minutes [31:0] $end
+$var integer 32 - seconds [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1 )
+$end
+#0
+$dumpvars
+bx -
+bx ,
+bx +
+bx *
+0(
+0'
+0&
+1%
+0$
+bx #
+bx "
+bx !
+$end
+#5000
+b0 *
+b0 !
+b0 -
+b0 "
+b0 ,
+b1100 #
+b1100 +
+1$
+#10000
+0$
+#15000
+1$
+#20000
+0$
+0%
+#25000
+b1 *
+1$
+#30000
+0$
+1'
+1(
+#35000
+b1 "
+b1 ,
+b1 !
+b1 -
+b0 *
+1$
+#40000
+0$
+#45000
+b1 *
+1$
+#50000
+0$
+0'
+#55000
+b10 !
+b10 -
+b0 *
+1$
+#60000
+0$
+#65000
+b1 *
+1$
+#70000
+0$
+1&
+#75000
+b1 #
+b1 +
+b11 !
+b11 -
+b0 *
+1$
+#80000
+0$
+#85000
+b1 *
+1$
+#90000
+0$
+0&
+#95000
+b100 !
+b100 -
+b0 *
+1$
+#100000
+0$
+#105000
+b1 *
+1$
+#110000
+0$
+0(
+#115000
+b101 !
+b101 -
+b0 *
+1$
+#120000
+0$
+#125000
+b1 *
+1$
+#130000
+0$
+#135000
+b110 !
+b110 -
+b0 *
+1$
+#140000
+0$
+#145000
+b1 *
+1$
+#150000
+0$
+#155000
+b111 !
+b111 -
+b0 *
+1$
+#160000
+0$
+1%
+#165000
+b0 !
+b0 -
+b0 "
+b0 ,
+b1100 #
+b1100 +
+1$
+#170000
+0$
+#175000
+1$
+#180000
+0$
+0%
+#185000
+b1 *
+1$
+#190000
+0$
+#195000
+b1 !
+b1 -
+b0 *
+1$
+#200000
+0$
+#205000
+b1 *
+1$
+#210000
+0$
+#215000
+b10 !
+b10 -
+b0 *
+1$
+#220000
+0$
+#225000
+b1 *
+1$
+#230000
+0$
